@@ -1,0 +1,1 @@
+This is a good way to setup a basic Travis-CI.
